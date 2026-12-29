@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+<defs>
+<path id="star" d="M0-41Q3-3 37 0Q3 3 0 41Q-3 3-37 0Q-3-3 0-41Z"/>
+<clipPath id="sphere"><circle r="124"/></clipPath>
+</defs>
+<g transform="translate(242 164) rotate(-23)" stroke="#17171a" stroke-width="2.8" fill="none">
+<ellipse rx="224" ry="53" fill="#d1ff58"/>
+<circle r="124" fill="#17171a"/>
+<g stroke="#c0a5ff" clip-path="url(#sphere)" transform="rotate(46)">
+<ellipse rx="101" ry="125"/><ellipse rx="56" ry="125"/><path d="M0-126V126"/>
+<path d="M-124-20Q0 62 124-20M-118 25Q0 103 118 25M-107 65Q0 132 107 65M-85 94Q0 139 85 94M-113-60Q0 8 113-60M-95-88Q0-42 95-88M-73-107Q0-80 73-107"/>
+</g>
+<circle r="124"/>
+<path fill="#d1ff58" d="M-224 0A224 53 0 0 0 224 0Q215 26 0 26Q-215 26-224 0Z"/>
+</g>
+<use href="#star" x="94" y="71"/><use href="#star" x="377" y="245" fill="#d1ff58" stroke="black" stroke-width="3"/>
+<use href="#star" transform="translate(413 202) scale(.42)"/><use href="#star" transform="translate(58 124) scale(.36)"/>
+</svg>

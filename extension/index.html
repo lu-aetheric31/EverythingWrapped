@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EverythingWrapped</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+<header><strong><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><path stroke="currentColor" stroke-width="5" d="M16 0v32M0 16h32M5 5l22 22M5 27L27 5"/></svg>EverythingWrapped</strong>
+<button id="settings">Tracking settings</button></header>
+<main>
+<div class="line"><h1>Your overview</h1>
+<select id="period" aria-label="Time period">
+<option value="1">Today</option><option value="yesterday">Yesterday</option>
+<option value="7" selected>Last 7 days</option><option value="30">Last 30 days</option>
+<option value="prevMonth">Last month</option><option value="365">Last 365 days</option>
+<option value="prevYear">Last year</option><option value="custom">Custom dates</option>
+</select></div>
+<div id="custom" hidden><label>From <input type="date" id="from"></label> <label>To <input type="date" id="to"></label></div>
+<p id="notice" role="status"></p>
+<section class="hero">
+<img src="orbit.svg" alt="">
+<div class="copy"><b id="dates"></b><h2 id="total">Your web time</h2><p id="summary"></p>
+<button id="play" disabled><span>▶</span> Play my story</button></div>
+</section>
+<div class="grid">
+<section><h3>Time breakdown</h3>
+<div class="strip"><div id="portion"></div></div>
+<div class="line"><span class="active">Active</span><strong id="active"></strong></div>
+<div class="line"><span class="idle">Idle</span><strong id="idle"></strong></div>
+<p>Idle starts after 2 minutes without keyboard or mouse activity. Locked time is excluded.</p></section>
+<section><div class="line"><h3>Top sites</h3><select id="sort" aria-label="Rank sites by"><option value="active">Active time</option><option value="idle">Idle time</option></select></div>
+<div id="sites"></div><button id="more" hidden>Show all</button></section>
+</div>
+<footer id="privacy"></footer>
+</main>
+<dialog id="prefs"><form method="dialog"><button class="close" aria-label="Close">×</button></form><h3>Tracking settings</h3>
+<p>Only the website in your focused tab counts. Hostnames and time totals stay in this browser. Private windows are excluded.</p>
+<button id="toggle">Pause tracking</button> <button id="clear">Erase all data</button></dialog>
+<dialog id="story">
+<div id="progress"></div>
+<div class="line"><strong>✳ EverythingWrapped</strong><button id="close" aria-label="Close story">×</button></div>
+<div id="slide" aria-live="polite"></div>
+<div class="line"><button id="back" aria-label="Previous slide">←</button><b id="counter"></b><button id="next" aria-label="Next slide">→</button></div>
+</dialog>
+</html>
